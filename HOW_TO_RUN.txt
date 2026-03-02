@@ -1,0 +1,36 @@
+# HOW TO RUN THE LMS PROJECT
+
+## Step 1: Setup Database
+1. Open Command Prompt
+2. Navigate to server folder:
+   cd "c:\Users\rajan\OneDrive\Desktop\SQL PROJECT\server"
+3. Run:
+   setup_db.bat
+4. Enter your MySQL root password when prompted
+
+## Step 2: Start Backend
+1. In server folder:
+   npm install
+   npm start
+2. Server runs on http://localhost:5000
+
+## Step 3: Start Frontend
+1. Open NEW Command Prompt
+2. Navigate to client folder:
+   cd "c:\Users\rajan\OneDrive\Desktop\SQL PROJECT\client"
+3. Run:
+   npm install
+   npm run dev
+4. Frontend runs on http://localhost:3000
+
+## Step 4: Use Application
+1. Open browser: http://localhost:3000
+2. Register new account
+3. Login
+4. Enroll in courses
+5. Watch videos (auto-resume & auto-next enabled)
+
+## Important Notes
+- Keep BOTH terminals running (backend + frontend)
+- Update server/.env with your MySQL password if needed
+- Default MySQL password in .env is "yourpassword"
